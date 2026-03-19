@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achadinhos que você não pode perder!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #f9f7ff 0%, #fff5f5 100%);
+        }
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .whatsapp-cta {
+            cursor: pointer;
+        }
+        .whatsapp-cta:hover {
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2) !important;
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen flex flex-col items-center justify-center p-4">
+    <div class="max-w-4xl w-full mx-auto">
+        <!-- Header with logo -->
+        <div class="text-center mb-8">
+            <div class="flex justify-center mb-6">
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-orange-400 to-pink-500 rounded-full opacity-20 blur-lg"></div>
+                    <img src="https://i.postimg.cc/7h77VwjL/Whats-App-Image-2026-03-19-at-10-02-42.jpg" 
+                         alt="Logo do Grupo de Achadinhos" 
+                         class="w-40 h-40 rounded-full object-cover border-4 border-white shadow-2xl relative z-10">
+                </div>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-2">
+                Achadinhos que você <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-pink-500">não pode perder!</span>
+            </h1>
+            <p class="text-lg text-gray-600">O grupo exclusivo de ofertas da Shopee e Mercado Livre</p>
+        </div>
+
+        <!-- Main content -->
+        <div class="bg-white rounded-3xl shadow-2xl overflow-hidden mb-8">
+            <div class="md:flex">
+                <!-- Left side - Benefits -->
+                <div class="md:w-2/3 p-8 md:p-12">
+                    <div class="mb-8">
+                        <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 flex items-center">
+                            <i data-lucide="zap" class="mr-3 text-orange-500"></i>
+                            <span>O que você vai encontrar no grupo:</span>
+                        </h2>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 bg-gradient-to-r from-green-100 to-green-50 p-3 rounded-xl mr-4">
+                                    <i data-lucide="sparkles" class="text-green-500"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-gray-800 text-lg mb-1">Ofertas Exclusivas</h3>
+                                    <p class="text-gray-600">Descubra promoções da Shopee e Mercado Livre antes de todo mundo. Seja o primeiro a saber!</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 bg-gradient-to-r from-blue-100 to-blue-50 p-3 rounded-xl mr-4">
+                                    <i data-lucide="tag" class="text-blue-500"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-gray-800 text-lg mb-1">Cupons e Descontos</h3>
+                                    <p class="text-gray-600">Receba dicas e cupons de descontos incríveis que você não encontraria sozinho.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 bg-gradient-to-r from-purple-100 to-purple-50 p-3 rounded-xl mr-4">
+                                    <i data-lucide="users" class="text-purple-500"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-gray-800 text-lg mb-1">Comunidade Exclusiva</h3>
+                                    <p class="text-gray-600">Faça parte de uma comunidade que adora economizar e encontrar produtos únicos e especiais.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Urgency section -->
+                    <div class="bg-gradient-to-r from-orange-50 to-pink-50 border border-orange-200 rounded-2xl p-6 mb-8">
+                        <div class="flex items-center mb-4">
+                            <i data-lucide="clock" class="text-orange-500 mr-3"></i>
+                            <h3 class="text-xl font-bold text-gray-800">Atenção: Vagas Limitadas!</h3>
+                        </div>
+                        <p class="text-gray-700 font-medium">
+                            <span class="text-orange-600 font-bold">Entre agora e não perca mais nenhum achado!</span> 
+                            O grupo tem capacidade limitada para manter a qualidade das ofertas. Garanta seu lugar antes que as vagas se esgotem!
+                        </p>
+                        <div class="flex items-center mt-4 text-sm text-gray-600">
+                            <i data-lucide="alert-circle" class="mr-2"></i>
+                            <span>Últimas vagas disponíveis - Não fique de fora!</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-center">
+                        <div class="bg-gray-50 rounded-xl p-4">
+                            <div class="text-2xl font-bold text-orange-500">500+</div>
+                            <div class="text-gray-600 text-sm">Ofertas por mês</div>
+                        </div>
+                        <div class="bg-gray-50 rounded-xl p-4">
+                            <div class="text-2xl font-bold text-green-500">80%</div>
+                            <div class="text-gray-600 text-sm">Economia média</div>
+                        </div>
+                        <div class="bg-gray-50 rounded-xl p-4">
+                            <div class="text-2xl font-bold text-purple-500">24/7</div>
+                            <div class="text-gray-600 text-sm">Ofertas atualizadas</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right side - CTA -->
+                <div class="md:w-1/3 bg-gradient-to-b from-orange-500 to-pink-500 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="text-center text-white mb-8">
+                        <i data-lucide="shopping-bag" class="w-16 h-16 mx-auto mb-4 float-animation"></i>
+                        <h3 class="text-2xl font-bold mb-2">Junte-se a nós!</h3>
+                        <p class="opacity-90">A comunidade de achadinhos mais ativa do Brasil</p>
+                    </div>
+                    
+                    <a href="#" 
+                       onclick="openWhatsAppLink(event)"
+                       class="bg-white text-gray-800 font-bold py-5 px-6 rounded-2xl text-center text-lg shadow-2xl hover:shadow-3xl transform hover:-translate-y-1 transition-all duration-300 pulse-animation flex items-center justify-center group whatsapp-cta">
+                        <i data-lucide="message-circle" class="mr-3 text-green-500"></i>
+                        <span>Entrar no Grupo Agora</span>
+                        <i data-lucide="arrow-right" class="ml-3 group-hover:translate-x-2 transition-transform"></i>
+                    </a>
+                    
+                    <div class="mt-8 text-center text-white text-sm opacity-80">
+                        <div class="flex items-center justify-center mb-2">
+                            <i data-lucide="shield" class="mr-2"></i>
+                            <span>100% Gratuito • Sem Spam</span>
+                        </div>
+                        <p>Clique no botão acima para entrar no WhatsApp</p>
+                    </div>
+                    
+                    <div class="mt-8 pt-6 border-t border-white border-opacity-20">
+                        <div class="flex justify-center space-x-4">
+                            <div class="bg-white bg-opacity-20 p-3 rounded-full">
+                                <i data-lucide="package" class="text-white"></i>
+                            </div>
+                            <div class="bg-white bg-opacity-20 p-3 rounded-full">
+                                <i data-lucide="credit-card" class="text-white"></i>
+                            </div>
+                            <div class="bg-white bg-opacity-20 p-3 rounded-full">
+                                <i data-lucide="gift" class="text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Testimonials -->
+        <div class="mb-12">
+            <h3 class="text-2xl font-bold text-gray-800 text-center mb-8">O que nossos membros dizem:</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-r from-orange-300 to-pink-300 rounded-full mr-3"></div>
+                        <div>
+                            <div class="font-bold text-gray-800">Maria S.</div>
+                            <div class="flex text-yellow-400">
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Economizei R$ 300 no último mês com as ofertas do grupo! Vale cada minuto!"</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-r from-blue-300 to-purple-300 rounded-full mr-3"></div>
+                        <div>
+                            <div class="font-bold text-gray-800">Carlos R.</div>
+                            <div class="flex text-yellow-400">
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"As ofertas chegam antes de acabar o estoque. Consegui um fone de ouvido com 70% de desconto!"</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-r from-green-300 to-teal-300 rounded-full mr-3"></div>
+                        <div>
+                            <div class="font-bold text-gray-800">Ana L.</div>
+                            <div class="flex text-yellow-400">
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"A comunidade é incrível! Todos compartilham cupons e dicas. Já indiquei para todas minhas amigas!"</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Final CTA -->
+        <div class="text-center bg-gradient-to-r from-orange-500 to-pink-500 rounded-3xl p-8 shadow-2xl">
+            <h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Não perca mais nenhuma oferta!</h3>
+            <p class="text-white text-lg mb-6 opacity-90">As vagas estão se esgotando rapidamente. Garanta seu lugar agora!</p>
+            <a href="#" 
+               onclick="openWhatsAppLink(event)"
+               class="inline-block bg-white text-gray-800 font-bold py-4 px-8 rounded-2xl text-lg shadow-2xl hover:shadow-3xl transform hover:scale-105 transition-all duration-300 whatsapp-cta">
+                <span class="flex items-center">
+                    <i data-lucide="message-circle" class="mr-3 text-green-500"></i>
+                    Entrar no Grupo AGORA
+                    <i data-lucide="arrow-right" class="ml-3"></i>
+                </span>
+            </a>
+            <p class="text-white text-sm mt-4 opacity-80">Clique acima para ser redirecionado ao WhatsApp</p>
+        </div>
+        
+        <!-- Footer -->
+        <div class="mt-12 text-center text-gray-500 text-sm">
+            <p>© 2023 Achadinhos Shopee & Mercado Livre • Todos os direitos reservados</p>
+            <p class="mt-2">Este grupo é independente e não possui vínculo oficial com Shopee ou Mercado Livre.</p>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        // Deep linking function to force opening in default browser
+        function openWhatsAppLink(event) {
+            event.preventDefault();
+            
+            // First, try to detect if we're in an in-app browser
+            const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+            const isInAppBrowser = /Instagram|FBAN|FBAV|Twitter|tiktok|Line|KAKAO|Snapchat|WebView| wv |Android.*AppleWebKit/.test(userAgent);
+            
+            if (isInAppBrowser) {
+                // We're in an in-app browser - try to open in system browser
+                const link = 'https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/pgin25';
+                
+                // Method 1: Try window.open with _system target (works on some browsers)
+                window.open(link, '_system');
+                
+                // Method 2: Try to redirect with a delay (fallback)
+                setTimeout(function() {
+                    window.location.href = 'intent://open?url=' + encodeURIComponent(link) + '#Intent;scheme=https;package=com.android.chrome;end';
+                }, 100);
+                
+                // Method 3: Ultimate fallback - show instructions
+                setTimeout(function() {
+                    if (!document.hidden) {
+                        alert('Para entrar no grupo, abra este link no seu navegador padrão (Chrome, Safari, etc.).\n\nCopie o link abaixo:\n' + link);
+                        // Try to copy to clipboard
+                        if (navigator.clipboard) {
+                            navigator.clipboard.writeText(link).then(() => {
+                                alert('Link copiado para a área de transferência! Cole no seu navegador padrão.');
+                            });
+                        }
+                    }
+                }, 500);
+            } else {
+                // We're in a regular browser - open normally
+                window.open('https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/pgin25', '_blank');
+            }
+        }
+        
+        // Add some interactive effects
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctaButtons = document.querySelectorAll('.whatsapp-cta');
+            ctaButtons.forEach(button => {
+                button.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-4px)';
+                });
+                button.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+            
+            // Add a simple counter for urgency
+            let count = 12;
+            const counterElement = document.createElement('div');
+            counterElement.className = 'text-center mt-4 text-white font-bold';
+            counterElement.innerHTML = `<div class="inline-block bg-white bg-opacity-20 px-4 py-2 rounded-full">Últimas ${count} vagas!</div>`;
+            
+            const finalCta = document.querySelector('.bg-gradient-to-r.from-orange-500.to-pink-500.p-8');
+            if (finalCta) {
+                finalCta.appendChild(counterElement);
+                
+                // Simulate decreasing counter (for visual effect only)
+                setInterval(() => {
+                    if (count > 1) {
+                        count--;
+                        counterElement.innerHTML = `<div class="inline-block bg-white bg-opacity-20 px-4 py-2 rounded-full">Últimas ${count} vagas!</div>`;
+                    }
+                }, 10000);
+            }
+        });
+    </script>
+<script src="https://deepsite.hf.co/deepsite-badge.js"></script>
+</body>
+</html>
